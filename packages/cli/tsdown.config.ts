@@ -7,8 +7,12 @@ export default defineConfig({
   },
   outDir: 'dist',
   minify: true,
+
   dts: {
-    oxc: true,
+    generator: 'oxc',
+    oxc: {
+      stripInternal: true,
+    },
   },
   cjsDefault: false,
 });

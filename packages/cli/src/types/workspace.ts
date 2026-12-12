@@ -1,8 +1,8 @@
 import type autoprefixer from 'autoprefixer';
+import type { Options as CssnanoOptions } from 'cssnano';
 import type { Options as HtmlMinifierOptions } from 'html-minifier-terser';
 import type { ObfuscatorOptions } from 'javascript-obfuscator';
 
-import cssnanoPlugin from 'cssnano';
 import { JSX } from 'react';
 
 export namespace WorkspaceScaffold {
@@ -138,7 +138,7 @@ export interface WorkspaceConfig<Find extends BuildFindMap = BuildFindMap> {
         /**
          * cssnano options, defined using the Options type from the cssnano package, allowing for various CSS optimization techniques such as merging rules, reducing colors, and removing whitespace to create smaller CSS files for production
          */
-        cssnano?: cssnanoPlugin.Options;
+        cssnano?: CssnanoOptions;
       };
       /**
        * JavaScript obfuscation options, defined using the ObfuscatorOptions type from the javascript-obfuscator package, allowing for various obfuscation techniques such as control flow flattening, string array encoding, and dead code injection to make the JavaScript code more difficult to reverse engineer
