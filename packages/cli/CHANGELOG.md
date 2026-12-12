@@ -1,5 +1,11 @@
 # @tixyel/cli
 
+## 3.7.1
+
+### Patch Changes
+
+- 7401178: Update dependencies and devDependencies across packages
+
 ## 3.7.0
 
 ### Minor Changes

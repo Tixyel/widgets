@@ -1,5 +1,11 @@
 # @tixyel/streamelements
 
+## 7.15.1
+
+### Patch Changes
+
+- 7401178: Update dependencies and devDependencies across packages
+
 ## 7.15.0
 
 ### Minor Changes
